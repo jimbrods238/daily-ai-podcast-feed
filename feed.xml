@@ -20,7 +20,19 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-                                                                                                                                                    <item>
+                                                                                                                                                        <item>
+      <title>AI in the news: November 29, 2026 — The Model That Fits in a Browser Tab</title>
+      <description>The AI efficiency race crossed a threshold this week: LlamaIndex released an OCR model with 8.1 million parameters that runs entirely in a web browser, with no GPU and no cloud connection required. That is the logical endpoint of a trend this show has tracked all week — but the apparent democratization hides a centralizing force, because the knowledge baked into that tiny model was still produced by a small club of well-resourced labs.</description>
+      <content:encoded><![CDATA[<h1>The Model That Fits in a Browser Tab</h1><p>The AI efficiency race crossed a threshold this week: LlamaIndex released an OCR model with 8.1 million parameters that runs entirely in a web browser, with no GPU and no cloud connection required. That is the logical endpoint of a trend this show has tracked all week — but the apparent democratization hides a centralizing force, because the knowledge baked into that tiny model was still produced by a small club of well-resourced labs.</p><h2>Featured story</h2><ul><li><a href="https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/">LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs</a> — MarkTechPost</li></ul><h2>Also today</h2><ul><li><a href="https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/">LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs</a> — MarkTechPost</li></ul>]]></content:encoded>
+      <pubDate>Sun, 29 Nov 2026 13:34:07 +0000</pubDate>
+      <link>https://daily-ai-podcast-feed.netlify.app/episodes/2026-11-29.html</link>
+      <enclosure url="https://pub-741f72bb69f44987a2c5f6824c94a413.r2.dev/episodes/2026-11-29.mp3" length="3048946" type="audio/mpeg"/>
+      <guid isPermaLink="false">briefing-2026-11-29</guid>
+      <itunes:duration>06:14</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI in the news: November 28, 2026 — Open-Source Medicine, With a Catch</title>
       <description>Ant Group has released a 560-billion-parameter open-source medical AI model — and the story is more complicated than it looks. The model is real, capable, and freely available, but self-hosting it requires the kind of GPU infrastructure only large health systems can afford, which means 'open' may not mean 'accessible' for the institutions that need it most.</description>
       <content:encoded><![CDATA[<h1>Open-Source Medicine, With a Catch</h1><p>Ant Group has released a 560-billion-parameter open-source medical AI model — and the story is more complicated than it looks. The model is real, capable, and freely available, but self-hosting it requires the kind of GPU infrastructure only large health systems can afford, which means 'open' may not mean 'accessible' for the institutions that need it most.</p><h2>Featured story</h2><ul><li><a href="https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/">Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token</a> — MarkTechPost</li></ul><h2>Also today</h2><ul><li><a href="https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/">Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token</a> — MarkTechPost</li></ul>]]></content:encoded>
